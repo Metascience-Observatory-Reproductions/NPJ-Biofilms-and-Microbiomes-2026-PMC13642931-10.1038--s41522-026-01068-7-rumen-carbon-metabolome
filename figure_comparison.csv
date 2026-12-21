@@ -1,0 +1,2 @@
+panel,plotted,bars,file_rows,bars_within_tolerance,of_rows_all_generated,of_rows_with_whole_numbers,tolerance
+Fig. 9D,log2FC = log2(GSP mean / CON mean),56,56,55,44 of 44,11 of 12,±0.01 (log2FC)
